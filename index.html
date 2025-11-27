@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock, Paper, Scissors Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Rock, Paper, Scissors</h1>
+        
+        <div class="score-board">
+            <div class="score-item">
+                <img src="player.png" alt="Player">
+                <div class="score-info">
+                    <h3>You</h3>
+                    <p id="playerScore">0</p>
+                </div>
+            </div>
+            
+            <div class="score-item">
+                <div class="score-info">
+                    <h3>Tie</h3>
+                    <p id="tieScore">0</p>
+                </div>
+            </div>
+            
+            <div class="score-item">
+                <img src="computer.png" alt="Computer">
+                <div class="score-info">
+                    <h3>Computer</h3>
+                    <p id="computerScore">0</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="game-section">
+            <div class="choices">
+                <h2>Your Choice</h2>
+                <div class="choice-buttons">
+                    <button class="choice-btn" data-choice="rock">
+                        <img src="rock.png" alt="Rock">
+                        <span>Rock</span>
+                    </button>
+                    <button class="choice-btn" data-choice="paper">
+                        <img src="paper.png" alt="Paper">
+                        <span>Paper</span>
+                    </button>
+                    <button class="choice-btn" data-choice="scissors">
+                        <img src="scissors.png" alt="Scissors">
+                        <span>Scissors</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="result">
+                <div id="resultMessage" class="result-message">Make your choice!</div>
+                <div class="result-images">
+                    <div class="result-item">
+                        <p>You</p>
+                        <img id="playerChoiceImg" src="" alt="Your choice">
+                    </div>
+                    <p class="vs">VS</p>
+                    <div class="result-item">
+                        <p>Computer</p>
+                        <img id="computerChoiceImg" src="" alt="Computer choice">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="resetBtn" class="reset-btn">Reset Score</button>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
